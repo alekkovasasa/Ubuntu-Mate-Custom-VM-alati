@@ -1,2 +1,9 @@
-# create-ubuntu-mate-custom-live-iso_1.6_all.deb
-Builds a bootable **Ubuntu MATE live ISO** from the system you are currently running (UEFI and legacy BIOS, LightDM autologin, Calamares installer 26.04, Ubiquity installer 22.04, desktop and server), and includes a small launcher to test the resulting ISO in a QEMU virtual machine.
+Ubuntu Mate Custom VM alati - jedan grafički program za:
+  1. Create live ISO       - pravljenje custom Live ISO-a (skripta je ugrađena u ovaj fajl)
+  2. Create VM files       - qcow2 disk + OVMF_VARS (+ TPM) za Linux, MacOSX ili Windows
+  3. Start QEMU (live / installed) - pokretanje ISO-a ili instaliranog sistema u QEMU-u (tri grane)
+  4. Write Linux ISO       - upis/kopiranje ISO-a na USB (dd, Ventoy ili obično kopiranje)
+  5. Write MacOsX DMG      - USB za instalaciju MacOSX-a (skripta je ugrađena u ovaj fajl)
+  6. Write Windows ISO     - Windows instalacioni USB (skripta je ugrađena u ovaj fajl)
+  7. Info
+  8. Disclaimer            - odricanje od odgovornosti (MacOSX i Windows samo za testiranje)
