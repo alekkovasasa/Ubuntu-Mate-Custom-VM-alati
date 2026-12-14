@@ -7,3 +7,5 @@ Ubuntu Mate Custom VM alati - jedan grafički program za:
   6. Write Windows ISO     - Windows instalacioni USB (skripta je ugrađena u ovaj fajl)
   7. Info                  - Informacije o programu
   8. Disclaimer            - odricanje od odgovornosti (MacOSX i Windows samo za testiranje)
+
+  Nova verzija programa je prilagođena za Ubuntu Mate 26.10.
