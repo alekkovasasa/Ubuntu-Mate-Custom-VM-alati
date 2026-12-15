@@ -9,4 +9,4 @@ Ubuntu Mate Custom VM alati - jedan grafički program za:
   8. Disclaimer            - odricanje od odgovornosti (MacOSX i Windows samo za testiranje)
 
   Verzija programa 1.2.2 je prilagođena za Ubuntu Mate 26.04,
-  a verzija programa 1.2.8 je prilagođena za Ubuntu Mate 26.10.
+  a verzija programa 1.2.9 je prilagođena za Ubuntu Mate 26.10.
