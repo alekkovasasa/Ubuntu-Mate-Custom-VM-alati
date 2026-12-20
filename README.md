@@ -11,7 +11,7 @@ Ubuntu Mate Custom VM alati - jedan grafički program za:
 8. Info - Informacije o programu.
 9. Disclaimer - odricanje od odgovornosti (MacOSX i Windows samo za testiranje).
    Verzija programa 1.2.2 je prilagođena za Ubuntu Mate 26.04,
-   a verzija programa 1.2.10 je prilagođena za Ubuntu Mate 26.10.
+   a verzija programa 1.2.12 je prilagođena za Ubuntu Mate 26.10.
 --------------------------------------------------------------------------------
  Uputstvo za particionisanje diskova (UEFI i LEGACY):
 1. UEFI sistem obavezna je GPT šema tabele particija.
