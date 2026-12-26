@@ -19,7 +19,7 @@ Ubuntu Mate Custom VM alati - jedan grafički program za:
    a verzija programa 1.2.12 je prilagođena za Ubuntu Mate 26.10.
 --------------------------------------------------------------------------------
  Uputstvo za particionisanje diskova (UEFI i LEGACY):
-1. Za UEFI sistem obavezan je GPT šema tabele particija.
+1. Za UEFI sistem obavezna je GPT šema tabele particija.
     - Tabela particija: GPT
     - Particije:-/boot/efi, 512 MB, FAT32.
                 -/ root, 20–30 GB, ext4.
