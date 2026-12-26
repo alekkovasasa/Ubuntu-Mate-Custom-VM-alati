@@ -1,7 +1,7 @@
 --------------------------------------------------------------------------------
-Verzija 1.2.2 je za Ubuntu Mate 26.04.
-Verzija 1.2.12 je za Ubuntu Mate 26.10.
-Verzija 1.2.13 dodata podrška za zvuk u qemu.
+1. Verzija 1.2.2 je za Ubuntu Mate 26.04.
+2. Verzija 1.2.12 je za Ubuntu Mate 26.10.
+3. Verzija 1.2.13 dodata podrška za zvuk u qemu.
 --------------------------------------------------------------------------------
 Ubuntu Mate Custom VM alati - jedan grafički program za:
 
