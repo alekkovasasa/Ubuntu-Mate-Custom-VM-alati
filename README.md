@@ -19,13 +19,13 @@ Ubuntu Mate Custom VM alati - jedan grafički program za:
    a verzija programa 1.2.12 je prilagođena za Ubuntu Mate 26.10.
 --------------------------------------------------------------------------------
  Uputstvo za particionisanje diskova (UEFI i LEGACY):
-1. UEFI sistem obavezna je GPT šema tabele particija.
-    Tabela particija: GPT
-    Particije:-/boot/efi, 512 MB, FAT32.
-              -/ root, 20–30 GB, ext4.
+1. Za UEFI sistem obavezan je GPT šema tabele particija.
+    - Tabela particija: GPT
+    - Particije:-/boot/efi, 512 MB, FAT32.
+                -/ root, 20–30 GB, ext4.
 2.Legacy sistem koristi MBR šemu tabele particija.
-    Tabela particija: MBR ili GPT (MBR je standard).
-    Particije:-/ root, i /home), ext4.
+    - Tabela particija: MBR ili GPT (MBR je standard).
+    - Particije:-/ root, i /home), ext4.
 Opis: MBR zapis je na početku diska (sektor 0) čuva prvu fazu GRUB-a,
             dok se ostali fajl sistemi smeštaju direktno u root particiju.
 Šta je sa /boot i /boot/grub particijama?
