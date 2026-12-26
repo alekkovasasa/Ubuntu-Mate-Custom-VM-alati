@@ -29,11 +29,11 @@ Ubuntu Mate Custom VM alati - jedan grafički program za:
 Opis: MBR zapis je na početku diska (sektor 0) čuva prvu fazu GRUB-a,
             dok se ostali fajl sistemi smeštaju direktno u root particiju.
 Šta je sa /boot i /boot/grub particijama?
-   -/boot particija: Danas se retko koristi, osim ako enkriptujete ceo disk,
-    obično je veličine 1 GB (ext4).
-    /boot/grub particija: Nije potrebna ni UEFI ni Legacy režimu.
-    GRUB konfiguracija i moduli se automatski smeštaju unutar glavne / (root)
-    particije (u /boot/grub) ili unutar /boot/efi (u UEFI modu).
+   - /boot particija: Danas se retko koristi, osim ako enkriptujete ceo disk,
+     obično je veličine 1 GB (ext4).
+   - /boot/grub particija: Nije potrebna ni UEFI ni Legacy režimu.
+   - GRUB konfiguracija i moduli se automatski smeštaju unutar glavne / (root)
+     particije (u /boot/grub) ili unutar /boot/efi (u UEFI modu).
 --------------------------------------------------------------------------------
  Uputstvo za instalaciju Ubuntu Mate Custom LIVE.
  1. Instalirati program Ventoy u linux.
