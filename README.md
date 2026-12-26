@@ -64,14 +64,14 @@ Opis: MBR zapis je na početku diska (sektor 0) čuva prvu fazu GRUB-a,
 22. Instalacija GRUB-a Root particija /dev/vda2 (ext4) YES
 23. Restart computer Done
 24. Napomena:
-    1. Folder /home/user/Desktop/share je šerovan folder.
-    5. Windows + E -> otvara Caja file manager.
-    6. Ctrl + Shift + T -> prevodi selektovani tekst.
-    7. Ctrl + Alt + Esc -> sa X ubija zaglavljen prozor.
-    8. Ctrl + Alt + Backspace -> na silu se odloguje.
-    9. Ctrl + Alt + Delete -> na silu ide u restart.
-   10. Firefox Downloads /home/user/Desktop.
-   11. Googl Chrome /home/user/Downloads promeniti u /home/user/Desktop. 
+    - Folder /home/user/Desktop/share je šerovan folder.
+    - Windows + E -> otvara Caja file manager.
+    - Ctrl + Shift + T -> prevodi selektovani tekst.
+    - Ctrl + Alt + Esc -> sa X ubija zaglavljen prozor.
+    - Ctrl + Alt + Backspace -> na silu se odloguje.
+    - Ctrl + Alt + Delete -> na silu ide u restart.
+    - Firefox Downloads /home/user/Desktop.
+    - Googl Chrome /home/user/Downloads promeniti u /home/user/Desktop. 
 ----------------------------------------------------------------------------------
  Uputstvo za instalaciju Ubuntu SERVER Custom LIVE.
  1. Server instaler sada pravi particije po zadatom opisu.
