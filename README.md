@@ -72,28 +72,30 @@ Opis: MBR zapis je na početku diska (sektor 0) čuva prvu fazu GRUB-a,
     9. Ctrl + Alt + Delete -> na silu ide u restart.
    10. Firefox Downloads /home/user/Desktop.
    11. Googl Chrome /home/user/Downloads promeniti u /home/user/Desktop. 
---------------------------------------------------------------------------------
+----------------------------------------------------------------------------------
  Uputstvo za instalaciju Ubuntu SERVER Custom LIVE.
- Server instaler sada pravi particije po zadatom opisu.
- Prvo se bira disk i prikaže veličina diska i koliko ima slobodnog prostora.
- Za svaku particiju (3, 4, 5…) bira se:
- namena:         /, /home, /var, /srv, /opt, /boot, swap
-                 ili neki drugi mount point koji upišeš;
- fajl sistem:    ext4, xfs ili btrfs (za swap se ovo preskače);
- veličina:       upisuješ 512M, 20G, 1T, ili procenat preostalog dela, npr. 50%.
-                Unos 100% uzima sav preostali prostor i tada je podela gotova.
- Pri svakom koraku vidiš šta je već definisano i koliko je još slobodno.
- Posle svake particije pita da li dodaješ još jednu.
- Ako odgovoriš “No”, ostatak diska ostaje neraspodeljen.
- Rezime: pre početka instalacije prikazuje celu tabelu particija.
+ 1. Server instaler sada pravi particije po zadatom opisu.
+ 2. Prvo se bira disk i prikaže veličina diska i koliko ima slobodnog prostora.
+ 3. Za svaku particiju (3, 4, 5…) bira se:
+    namena:         /, /home, /var, /srv, /opt, /boot, swap
+                    ili neki drugi mount point koji upišeš;
+    fajl sistem:    ext4, xfs ili btrfs (za swap se ovo preskače);
+    veličina:       upisuješ 512M, 20G, 1T, ili procenat preostalog dela, npr. 50%.
+                    Unos 100% uzima sav preostali prostor i tada je podela gotova.
+ 4. Pri svakom koraku vidi se šta je već definisano i koliko je još slobodno.
+ 5. Posle svake particije vas pita da li dodajete još jednu.
+ 6. Ako odgovoriš “No”, ostatak diska ostaje neraspodeljen.
+ 7. Rezime: pre početka instalacije prikazuje celu tabelu particija.
 
- Particije 1 (bios_grub, 1 MiB) i 2 (EFI, 512 MiB) se uvek prave automatski.
- Bez njih ne radi dizanje na UEFI i Legacy. Tvoje particije počinju od broja 3.
- Root (/) je obavezan i mora imati bar 4 GiB. Ako pokušaš da swap ili neka druga
- particija pojede prostor potreban za root, skripta to odbije i traži novi unos.
- Fstab, formatiranje i redosled montiranja prate tvoj plan.
- Razdvojeni /home ili /var dobiju sadržaj iz live sistema.
- Dodati su paketi xfsprogs i btrfs-progs u server ISO, da bi XFS i Btrfs radili.
+ - Particije 1 (bios_grub, 1 MiB) i 2 (EFI, 512 MiB) se uvek prave automatski.
+ - Bez njih ne radi dizanje na UEFI i Legacy.
+ - Tvoje particije počinju od broja 3.
+ - Root (/) je obavezan i mora imati bar 4 GiB.
+ - Ako pokušaš da sa swap ili nekom drugom particijom pojedeš sav prostor za root,
+   skripta to odbije i traži novi unos.
+ - Fstab, formatiranje i redosled montiranja prate tvoj plan.
+ - Razdvojeni /home ili /var dobiju sadržaj iz live sistema.
+ - Dodati su paketi xfsprogs i btrfs-progs u server ISO, da bi XFS i Btrfs radili.
 --------------------------------------------------------------------------------
- Instalacija servera se ručno pokreće komandom "sudo server-install".
+ - Instalacija servera se ručno pokreće komandom "sudo server-install".
 --------------------------------------------------------------------------------
