@@ -94,6 +94,6 @@ Opis: MBR zapis je na početku diska (sektor 0) čuva prvu fazu GRUB-a,
  Fstab, formatiranje i redosled montiranja prate tvoj plan.
  Razdvojeni /home ili /var dobiju sadržaj iz live sistema.
  Dodati su paketi xfsprogs i btrfs-progs u server ISO, da bi XFS i Btrfs radili.
-
+--------------------------------------------------------------------------------
  Instalacija servera se ručno pokreće komandom "sudo server-install".
 --------------------------------------------------------------------------------
