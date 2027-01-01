@@ -3,6 +3,7 @@
 2. Verzija 1.2.12 je za Ubuntu Mate 26.10.
 3. Verzija 1.2.13 dodata podrška za zvuk u qemu.
 4. Verzija 1.2.14 računa širinu slike u odnosu na font i tabove.
+5. Verzija 1.3.0 dodata podrška za engleski jezik.
 --------------------------------------------------------------------------------
 Ubuntu Mate Custom VM alati - jedan grafički program za:
 
